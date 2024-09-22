@@ -4,3 +4,4 @@
 - 2024-09-19: update license headers
 - 2024-09-22: configure hardhat network
 - 2024-09-22: add frontend skeleton
+- 2024-09-22: configure hardhat network
