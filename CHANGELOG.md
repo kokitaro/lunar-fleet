@@ -6,3 +6,4 @@
 - 2024-09-22: add frontend skeleton
 - 2024-09-22: configure hardhat network
 - 2024-10-08: update license headers
+- 2024-10-13: style landing page
