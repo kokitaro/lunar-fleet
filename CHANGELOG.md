@@ -8,3 +8,4 @@
 - 2024-10-08: update license headers
 - 2024-10-13: style landing page
 - 2024-10-30: update license headers
+- 2024-10-30: fix mint logic edge case
