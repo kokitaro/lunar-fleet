@@ -11,3 +11,4 @@
 - 2024-10-30: fix mint logic edge case
 - 2024-11-03: update contract compiler
 - 2024-11-13: tweak gas limits in config
+- 2024-11-16: wire up wallet connect
