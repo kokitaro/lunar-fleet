@@ -13,3 +13,4 @@
 - 2024-11-13: tweak gas limits in config
 - 2024-11-16: wire up wallet connect
 - 2024-11-18: fix royalty calculation
+- 2024-11-18: fix mint logic edge case
