@@ -12,3 +12,4 @@
 - 2024-11-03: update contract compiler
 - 2024-11-13: tweak gas limits in config
 - 2024-11-16: wire up wallet connect
+- 2024-11-18: fix royalty calculation
