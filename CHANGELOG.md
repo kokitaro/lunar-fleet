@@ -14,3 +14,4 @@
 - 2024-11-16: wire up wallet connect
 - 2024-11-18: fix royalty calculation
 - 2024-11-18: fix mint logic edge case
+- 2024-11-19: bump dependency versions
