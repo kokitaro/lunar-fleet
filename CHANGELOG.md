@@ -15,3 +15,4 @@
 - 2024-11-18: fix royalty calculation
 - 2024-11-18: fix mint logic edge case
 - 2024-11-19: bump dependency versions
+- 2024-11-22: fix royalty calculation
