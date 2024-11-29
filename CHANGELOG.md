@@ -19,3 +19,4 @@
 - 2024-11-23: update README with setup instructions
 - 2024-11-25: add initial project scaffold
 - 2024-11-25: add collection config
+- 2024-11-29: add CI workflow
