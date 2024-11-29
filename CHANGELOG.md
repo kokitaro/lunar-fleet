@@ -21,3 +21,4 @@
 - 2024-11-25: add collection config
 - 2024-11-29: add CI workflow
 - 2024-11-29: add batch mint support
+- 2024-11-29: add collection config
