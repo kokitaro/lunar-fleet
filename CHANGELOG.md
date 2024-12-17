@@ -24,3 +24,4 @@
 - 2024-11-29: add collection config
 - 2024-12-16: document deployment steps
 - 2024-12-16: add pinata upload helper
+- 2024-12-17: optimize tokenURI loop
