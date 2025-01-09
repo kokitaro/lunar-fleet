@@ -27,3 +27,4 @@
 - 2024-12-17: optimize tokenURI loop
 - 2025-01-09: add events for tracking
 - 2025-01-09: add opensea metadata fields
+- 2025-01-09: add metadata generation script
