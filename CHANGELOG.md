@@ -25,3 +25,4 @@
 - 2024-12-16: document deployment steps
 - 2024-12-16: add pinata upload helper
 - 2024-12-17: optimize tokenURI loop
+- 2025-01-09: add events for tracking
