@@ -30,3 +30,4 @@
 - 2025-01-09: add metadata generation script
 - 2025-01-10: add events for tracking
 - 2025-01-27: document deployment steps
+- 2025-01-27: add security notes
