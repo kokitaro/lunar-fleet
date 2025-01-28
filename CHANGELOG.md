@@ -32,3 +32,4 @@
 - 2025-01-27: document deployment steps
 - 2025-01-27: add security notes
 - 2025-01-28: add metadata generation script
+- 2025-01-28: add metadata generation script
