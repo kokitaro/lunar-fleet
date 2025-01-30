@@ -33,3 +33,4 @@
 - 2025-01-27: add security notes
 - 2025-01-28: add metadata generation script
 - 2025-01-28: add metadata generation script
+- 2025-01-30: fix mint logic edge case
