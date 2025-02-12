@@ -35,3 +35,4 @@
 - 2025-01-28: add metadata generation script
 - 2025-01-30: fix mint logic edge case
 - 2025-01-30: fix nonce handling in mint
+- 2025-02-12: refactor contract for gas efficiency
