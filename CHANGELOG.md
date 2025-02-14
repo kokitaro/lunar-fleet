@@ -38,3 +38,4 @@
 - 2025-02-12: refactor contract for gas efficiency
 - 2025-02-14: wire up wallet connect
 - 2025-02-14: add opensea metadata fields
+- 2025-02-14: document deployment steps
