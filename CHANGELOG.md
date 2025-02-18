@@ -39,3 +39,4 @@
 - 2025-02-14: wire up wallet connect
 - 2025-02-14: add opensea metadata fields
 - 2025-02-14: document deployment steps
+- 2025-02-18: update contract compiler
