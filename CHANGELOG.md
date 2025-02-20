@@ -41,3 +41,4 @@
 - 2025-02-14: document deployment steps
 - 2025-02-18: update contract compiler
 - 2025-02-20: add events for tracking
+- 2025-02-20: add opensea metadata fields
