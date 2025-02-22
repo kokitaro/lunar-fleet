@@ -43,3 +43,4 @@
 - 2025-02-20: add events for tracking
 - 2025-02-20: add opensea metadata fields
 - 2025-02-20: update contract compiler
+- 2025-02-22: improve error handling in deploy script
