@@ -46,3 +46,4 @@
 - 2025-02-22: improve error handling in deploy script
 - 2025-02-22: update contract compiler
 - 2025-03-03: fix nonce handling in mint
+- 2025-03-03: add frontend skeleton
