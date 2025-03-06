@@ -49,3 +49,4 @@
 - 2025-03-03: add frontend skeleton
 - 2025-03-06: fix nonce handling in mint
 - 2025-03-06: update README with setup instructions
+- 2025-03-06: add CI workflow
