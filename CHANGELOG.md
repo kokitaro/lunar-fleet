@@ -52,3 +52,4 @@
 - 2025-03-06: add CI workflow
 - 2025-03-21: add opensea metadata fields
 - 2025-03-23: add pinata upload helper
+- 2025-03-23: add security notes
