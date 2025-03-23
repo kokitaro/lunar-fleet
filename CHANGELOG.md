@@ -53,3 +53,4 @@
 - 2025-03-21: add opensea metadata fields
 - 2025-03-23: add pinata upload helper
 - 2025-03-23: add security notes
+- 2025-03-23: optimize tokenURI loop
