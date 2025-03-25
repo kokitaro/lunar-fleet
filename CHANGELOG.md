@@ -54,3 +54,4 @@
 - 2025-03-23: add pinata upload helper
 - 2025-03-23: add security notes
 - 2025-03-23: optimize tokenURI loop
+- 2025-03-25: add metadata generation script
