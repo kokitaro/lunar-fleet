@@ -57,3 +57,4 @@
 - 2025-03-25: add metadata generation script
 - 2025-03-25: add events for tracking
 - 2025-03-29: clean up unused imports
+- 2025-03-31: add pinata upload helper
