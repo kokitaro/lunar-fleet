@@ -58,3 +58,4 @@
 - 2025-03-25: add events for tracking
 - 2025-03-29: clean up unused imports
 - 2025-03-31: add pinata upload helper
+- 2025-04-01: add collection config
